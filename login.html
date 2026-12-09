@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101C2C">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Welcome back · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header"><div class="public-wrap navbar"><a class="brand" href="index.html" aria-label="Sociq home">Sociq</a><a class="btn btn-quiet" href="index.html">Back to home</a></div></header>
+  <main class="auth-layout public-wrap" id="main">
+    <section class="panel auth-card">
+      <h2>Welcome back</h2><p class="muted auth-summary">Sign in to your Sociq workspace.</p>
+      <form id="auth-form" class="stack">
+        <label class="field" for="email"><span>Email address</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="160"></label>
+        <label class="field" for="password"><span>Password</span><span class="password-field"><input type="password" id="password" name="password" autocomplete="current-password"  required><button class="password-toggle" type="button" data-password="password" aria-label="Show password" aria-pressed="false">Show</button></span></label>
+        <p class="form-feedback" id="auth-feedback" role="status" hidden></p>
+        <button class="btn btn-primary btn-large full" type="submit">Log in</button>
+      </form>
+      <p class="auth-link">New to Sociq? <a href="register.html">Create an account</a></p>
+      <div class="demo-access" id="demo"><p>Just exploring? Open a sample workspace.</p><button class="btn btn-outline full" id="demo-login" type="button">Continue with demo account</button></div>
+    </section>
+  </main>
+</body>
+</html>

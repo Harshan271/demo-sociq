@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101C2C">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Settings · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="settings" class="workspace" hidden>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="workspace-nav"></div>
+  <main class="app-main" id="main" tabindex="-1">
+    <div class="app-container">
+    <div class="dashboard-heading"><div><p class="eyebrow"><span class="signal"></span> Account</p><h1>Settings</h1><p class="muted">Manage your profile, password, and workspace preferences.</p></div></div>
+    <div class="settings-grid">
+      <section class="panel settings-panel" aria-labelledby="profile-title">
+        <div class="settings-identity"><span class="avatar avatar-large" id="settings-avatar" aria-hidden="true"></span><div><h2 id="profile-title">Profile information</h2><p class="muted" id="settings-identity"></p></div></div>
+        <form id="profile-form" class="stack">
+          <label class="field"><span>Full name</span><input name="name" autocomplete="name" required maxlength="80"></label>
+          <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+          <label class="field"><span>Bio <small>(optional)</small></span><textarea name="bio" rows="3" maxlength="240" placeholder="A short note about your role or interests"></textarea></label>
+          <p class="form-feedback" id="profile-feedback" role="status" hidden></p>
+          <div><button class="btn btn-primary" type="submit">Save profile</button></div>
+        </form>
+      </section>
+      <section class="panel settings-panel" aria-labelledby="password-title">
+        <h2 id="password-title">Change password</h2><p class="muted">Use at least 8 characters for your new password.</p>
+        <form id="password-form" class="stack">
+          <label class="field" for="current"><span>Current password</span><span class="password-field"><input type="password" id="current" name="current" autocomplete="current-password"  required><button class="password-toggle" type="button" data-password="current" aria-label="Show current password" aria-pressed="false">Show</button></span></label>
+          <label class="field" for="new"><span>New password</span><span class="password-field"><input type="password" id="new" name="new" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password="new" aria-label="Show new password" aria-pressed="false">Show</button></span></label>
+          <label class="field" for="confirm"><span>Confirm new password</span><span class="password-field"><input type="password" id="confirm" name="confirm" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password="confirm" aria-label="Show confirm new password" aria-pressed="false">Show</button></span></label>
+          <p class="form-feedback" id="password-feedback" role="status" hidden></p>
+          <div><button class="btn btn-primary" type="submit">Update password</button></div>
+        </form>
+      </section>
+      <section class="panel settings-panel" aria-labelledby="preferences-title">
+        <h2 id="preferences-title">Workspace preferences</h2><p class="muted">Choose a default dashboard platform and what updates to see in the workspace.</p>
+        <form id="preferences-form" class="stack">
+          <label class="field"><span>Default platform</span><select name="platform" id="settings-platform"><option value="">All platforms</option></select></label>
+          <label class="check"><input type="checkbox" name="trend-notices"><span><strong>Trending topic alerts</strong><small>Show trending highlights in workspace notifications.</small></span></label>
+          <label class="check"><input type="checkbox" name="sample-notices"><span><strong>Dataset notices</strong><small>Show the latest sample dataset date.</small></span></label>
+          <p class="form-feedback" id="preferences-feedback" role="status" hidden></p>
+          <div><button class="btn btn-primary" type="submit">Save preferences</button></div>
+        </form>
+      </section>
+      <section class="panel settings-panel session-panel" aria-labelledby="session-title">
+        <h2 id="session-title">Session</h2><p class="muted">Log out of this browser tab and return to the Sociq welcome page.</p><div><button class="btn btn-outline" type="button" data-logout>Log out</button></div>
+      </section>
+    </div></div>
+  </main>
+</body>
+</html>
