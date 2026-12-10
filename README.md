@@ -1,4 +1,4 @@
-# Sociq 
+# Sociq  
 
 A simple seven-page social media analytics website for the SDP project. The colors are midnight navy (#101C2C), deep blue (#183B4E), electric teal (#20B8A5), warm off-white (#F4F6F3), and white (#FFFFFF).
 
